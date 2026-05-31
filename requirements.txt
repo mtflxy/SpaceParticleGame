@@ -1,0 +1,13 @@
+# Stellar Hands - 依赖
+# Python 3.11.x
+pygame>=2.6.0
+opencv-python>=4.5.0
+numpy>=1.20.0
+mediapipe==0.10.9
+protobuf<5
+absl-py
+attrs
+flatbuffers
+
+# 可选：打包用
+# pyinstaller>=6.0
