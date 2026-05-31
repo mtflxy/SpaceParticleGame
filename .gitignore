@@ -1,6 +1,7 @@
 # Build artifacts
 build/
-dist/
+dist/*
+!dist/.gitkeep
 build_env/
 *.spec.bak
 __pycache__/
